@@ -1,0 +1,1772 @@
+/* =====================================================
+   GAUTAM KUMAR PORTFOLIO
+   PROFESSIONAL CSS
+===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+
+    --bg:#081b29;
+
+    --second-bg:#112e42;
+
+    --main:#00abf0;
+
+    --white:#ffffff;
+
+    --text:#ededed;
+
+    --shadow:0 0 25px rgba(0,171,240,.35);
+
+}
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Poppins',sans-serif;
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    overflow-x:hidden;
+
+}
+
+/* ================= Scrollbar ================= */
+
+::-webkit-scrollbar{
+
+    width:12px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#02111d;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--main);
+
+    border-radius:30px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#0095d4;
+
+}
+
+/* ================= Header ================= */
+
+header{
+
+    position:fixed;
+
+    width:100%;
+
+    top:0;
+
+    left:0;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 9%;
+
+    background:rgba(8,27,41,.95);
+
+    backdrop-filter:blur(10px);
+
+    z-index:1000;
+
+}
+
+.logo{
+
+    font-size:32px;
+
+    color:var(--main);
+
+    font-weight:700;
+
+}
+
+nav{
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+nav a{
+
+    color:var(--white);
+
+    text-decoration:none;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:var(--main);
+
+}
+
+.theme-btn{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:var(--main);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    color:white;
+
+    transition:.4s;
+
+}
+
+.theme-btn:hover{
+
+    transform:rotate(180deg);
+
+}
+/* =====================================================
+   HOME SECTION
+===================================================== */
+
+.home{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:140px 9% 80px;
+
+    gap:60px;
+
+}
+
+.home-content{
+
+    flex:1;
+
+}
+
+.home-content h3{
+
+    font-size:28px;
+
+    color:#b8c6d0;
+
+    margin-bottom:10px;
+
+}
+
+.home-content h1{
+
+    font-size:65px;
+
+    font-weight:700;
+
+    color:#ffffff;
+
+    margin-bottom:15px;
+
+}
+
+.home-content h2{
+
+    font-size:35px;
+
+    color:var(--main);
+
+    min-height:50px;
+
+    margin-bottom:20px;
+
+}
+
+.home-content p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#d4d4d4;
+
+    margin-bottom:30px;
+
+}
+
+/* ================= Buttons ================= */
+
+.buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    background:var(--main);
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    font-weight:600;
+
+    transition:.4s;
+
+    box-shadow:var(--shadow);
+
+}
+
+.btn:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.btn2{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    border:2px solid var(--main);
+
+    color:var(--main);
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    font-weight:600;
+
+    transition:.4s;
+
+}
+
+.btn2:hover{
+
+    background:var(--main);
+
+    color:white;
+
+}
+
+/* ================= Social Icons ================= */
+
+.social-icons{
+
+    display:flex;
+
+    gap:20px;
+
+    margin-top:35px;
+
+}
+
+.social-icons a{
+
+    width:50px;
+
+    height:50px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border:2px solid var(--main);
+
+    border-radius:50%;
+
+    color:var(--main);
+
+    font-size:22px;
+
+    transition:.4s;
+
+}
+
+.social-icons a:hover{
+
+    background:var(--main);
+
+    color:white;
+
+    transform:translateY(-8px);
+
+}
+
+/* ================= Profile Image ================= */
+
+.home-image{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.home-image img{
+
+    width:380px;
+
+    height:380px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:6px solid var(--main);
+
+    box-shadow:0 0 35px rgba(0,171,240,.45);
+
+    animation:floatImage 4s ease-in-out infinite;
+
+}
+
+@keyframes floatImage{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-20px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ================= Heading ================= */
+
+.heading{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.heading h2{
+
+    font-size:45px;
+
+    color:var(--main);
+
+    position:relative;
+
+}
+
+.heading h2::after{
+
+    content:"";
+
+    width:90px;
+
+    height:4px;
+
+    background:var(--main);
+
+    display:block;
+
+    margin:15px auto;
+
+    border-radius:20px;
+
+}
+/* =====================================================
+   ABOUT SECTION
+===================================================== */
+
+#about{
+    padding:100px 9%;
+    background:var(--second-bg);
+}
+
+.about-container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+    flex-wrap:wrap;
+}
+
+.about-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.about-image img{
+    width:350px;
+    height:350px;
+    object-fit:cover;
+    border-radius:20px;
+    border:5px solid var(--main);
+    box-shadow:0 0 25px rgba(0,171,240,.35);
+    transition:.4s;
+}
+
+.about-image img:hover{
+    transform:scale(1.05);
+}
+
+.about-content{
+    flex:1.3;
+}
+
+.about-content h3{
+    font-size:32px;
+    color:var(--white);
+    margin-bottom:20px;
+}
+
+.about-content p{
+    font-size:17px;
+    color:#d8d8d8;
+    line-height:1.9;
+    margin-bottom:30px;
+}
+
+/* =====================
+   ABOUT INFO
+===================== */
+
+.about-info{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.about-info div{
+    background:#0c2436;
+    padding:18px 20px;
+    border-radius:12px;
+    border-left:4px solid var(--main);
+    transition:.35s;
+    box-shadow:0 5px 15px rgba(0,0,0,.25);
+}
+
+.about-info div:hover{
+    transform:translateY(-6px);
+    box-shadow:0 0 20px rgba(0,171,240,.25);
+}
+
+.about-info b{
+    color:var(--main);
+}
+
+/* =====================
+   ABOUT BUTTON
+===================== */
+
+.about-btn{
+    margin-top:35px;
+}
+
+.about-btn .btn{
+    margin-right:15px;
+}
+
+/* =====================
+   ABOUT ANIMATION
+===================== */
+
+.about-image{
+    animation:aboutLeft 1s ease;
+}
+
+.about-content{
+    animation:aboutRight 1s ease;
+}
+
+@keyframes aboutLeft{
+
+    from{
+        opacity:0;
+        transform:translateX(-60px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+
+}
+
+@keyframes aboutRight{
+
+    from{
+        opacity:0;
+        transform:translateX(60px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+
+}
+
+/* =====================
+   ABOUT RESPONSIVE
+===================== */
+
+@media(max-width:900px){
+
+.about-container{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.about-info{
+
+    grid-template-columns:1fr;
+
+}
+
+.about-image img{
+
+    width:280px;
+    height:280px;
+
+}
+
+.about-content h3{
+
+    font-size:28px;
+
+}
+
+}
+/* =====================================================
+   SKILLS SECTION
+===================================================== */
+
+#skills{
+    padding:100px 9%;
+    background:var(--bg);
+}
+
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.skill-card{
+    background:#102638;
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+    transition:.4s;
+    border:2px solid transparent;
+    box-shadow:0 8px 25px rgba(0,0,0,.25);
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+    border-color:var(--main);
+    box-shadow:0 0 25px rgba(0,171,240,.35);
+}
+
+.skill-card i{
+    font-size:60px;
+    color:var(--main);
+    margin-bottom:20px;
+}
+
+.skill-card h3{
+    font-size:26px;
+    color:#fff;
+    margin-bottom:20px;
+}
+
+/* ======================
+   PROGRESS BAR
+====================== */
+
+.progress{
+    width:100%;
+    height:12px;
+    background:#1b3a50;
+    border-radius:30px;
+    overflow:hidden;
+}
+
+.progress-bar{
+    height:100%;
+    background:linear-gradient(90deg,#00abf0,#38bdf8);
+    border-radius:30px;
+    text-align:right;
+    color:#fff;
+    font-size:12px;
+    font-weight:600;
+    padding-right:8px;
+    line-height:12px;
+}
+
+/* Widths */
+
+.html{
+    width:95%;
+}
+
+.css{
+    width:90%;
+}
+
+.js{
+    width:85%;
+}
+
+.java{
+    width:80%;
+}
+
+.python{
+    width:75%;
+}
+
+.github{
+    width:90%;
+}
+
+/* ======================
+   ANIMATION
+====================== */
+
+.skill-card{
+    animation:skillFade .8s ease;
+}
+
+@keyframes skillFade{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ======================
+   RESPONSIVE
+====================== */
+
+@media(max-width:768px){
+
+    .skills-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .skill-card{
+
+        padding:25px;
+
+    }
+
+    .skill-card h3{
+
+        font-size:22px;
+
+    }
+
+}
+/* =====================================================
+   PROJECTS SECTION
+===================================================== */
+
+#projects{
+    padding:100px 9%;
+    background:var(--second-bg);
+}
+
+.projects-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
+
+    gap:35px;
+
+}
+
+.project-card{
+
+    background:#102638;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.4s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 0 30px rgba(0,171,240,.35);
+
+}
+
+/* ================= IMAGE ================= */
+
+.project-card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+    transition:.4s;
+
+}
+
+.project-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+/* ================= CONTENT ================= */
+
+.project-content{
+
+    padding:25px;
+
+}
+
+.project-content h3{
+
+    font-size:28px;
+
+    color:#fff;
+
+    margin-bottom:15px;
+
+}
+
+.project-content p{
+
+    color:#d5d5d5;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+/* ================= BUTTONS ================= */
+
+.project-content .btn{
+
+    margin-right:12px;
+
+    margin-bottom:10px;
+
+}
+
+.project-content .btn2{
+
+    margin-bottom:10px;
+
+}
+
+/* ================= ANIMATION ================= */
+
+.project-card{
+
+    animation:projectFade .8s ease;
+
+}
+
+@keyframes projectFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+.projects-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.project-card img{
+
+    height:200px;
+
+}
+
+.project-content h3{
+
+    font-size:24px;
+
+}
+
+}
+/* =====================================================
+   SERVICES SECTION
+===================================================== */
+
+#services{
+    padding:100px 9%;
+    background:var(--bg);
+}
+
+.service-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.service-card{
+    background:#102638;
+    padding:35px 25px;
+    border-radius:20px;
+    text-align:center;
+    transition:.4s;
+    border:2px solid transparent;
+    cursor:pointer;
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+    border-color:var(--main);
+    box-shadow:0 0 30px rgba(0,171,240,.35);
+}
+
+.service-card i{
+    font-size:55px;
+    color:var(--main);
+    margin-bottom:20px;
+}
+
+.service-card h3{
+    color:#fff;
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.service-card p{
+    color:#d5d5d5;
+    line-height:1.8;
+    font-size:16px;
+}
+
+/* =====================================================
+   EDUCATION SECTION
+===================================================== */
+
+#education{
+    padding:100px 9%;
+    background:var(--second-bg);
+}
+
+.timeline{
+    position:relative;
+    max-width:900px;
+    margin:auto;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:0;
+    width:4px;
+    height:100%;
+    background:var(--main);
+    transform:translateX(-50%);
+}
+
+.timeline-box{
+    width:45%;
+    background:#102638;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:40px;
+    position:relative;
+    transition:.4s;
+}
+
+.timeline-box:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 25px rgba(0,171,240,.35);
+}
+
+.timeline-box:nth-child(odd){
+    margin-right:auto;
+}
+
+.timeline-box:nth-child(even){
+    margin-left:auto;
+}
+
+.timeline-box h3{
+    color:#fff;
+    margin-bottom:10px;
+}
+
+.timeline-box span{
+    color:var(--main);
+    font-weight:600;
+    display:block;
+    margin-bottom:10px;
+}
+
+.timeline-box p{
+    color:#d5d5d5;
+    line-height:1.8;
+}
+
+/* Timeline Circle */
+
+.timeline-box::before{
+    content:"";
+    position:absolute;
+    top:30px;
+    width:18px;
+    height:18px;
+    background:var(--main);
+    border-radius:50%;
+}
+
+.timeline-box:nth-child(odd)::before{
+    right:-38px;
+}
+
+.timeline-box:nth-child(even)::before{
+    left:-38px;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:900px){
+
+.timeline::before{
+    left:20px;
+}
+
+.timeline-box{
+    width:100%;
+    margin-left:40px !important;
+}
+
+.timeline-box::before{
+    left:-30px !important;
+}
+
+}
+/* =====================================================
+   CERTIFICATES SECTION
+===================================================== */
+
+#certificates{
+    padding:100px 9%;
+    background:var(--bg);
+}
+
+.certificate-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.certificate-card{
+    background:#102638;
+    padding:35px 25px;
+    text-align:center;
+    border-radius:20px;
+    transition:.4s;
+    border:2px solid transparent;
+}
+
+.certificate-card:hover{
+    transform:translateY(-10px);
+    border-color:var(--main);
+    box-shadow:0 0 25px rgba(0,171,240,.35);
+}
+
+.certificate-card i{
+    font-size:55px;
+    color:var(--main);
+    margin-bottom:20px;
+}
+
+.certificate-card h3{
+    color:#fff;
+    margin-bottom:15px;
+    font-size:26px;
+}
+
+.certificate-card p{
+    color:#d6d6d6;
+    line-height:1.8;
+}
+
+/* =====================================================
+   CONTACT SECTION
+===================================================== */
+
+#contact{
+    padding:100px 9%;
+    background:var(--second-bg);
+}
+
+form{
+    max-width:800px;
+    margin:auto;
+}
+
+form input,
+form textarea{
+
+    width:100%;
+
+    padding:18px 20px;
+
+    margin-bottom:20px;
+
+    background:#102638;
+
+    color:#fff;
+
+    border:2px solid transparent;
+
+    border-radius:10px;
+
+    outline:none;
+
+    transition:.3s;
+
+    font-size:16px;
+
+}
+
+form input:focus,
+form textarea:focus{
+
+    border-color:var(--main);
+
+    box-shadow:0 0 15px rgba(0,171,240,.3);
+
+}
+
+form textarea{
+
+    resize:none;
+
+}
+
+form button{
+
+    cursor:pointer;
+
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer{
+
+    background:#06131d;
+
+    text-align:center;
+
+    padding:40px 20px;
+
+}
+
+.footer-content h2{
+
+    color:var(--main);
+
+    margin-bottom:15px;
+
+}
+
+.footer-content p{
+
+    color:#cccccc;
+
+    margin-bottom:20px;
+
+}
+
+.footer-social{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-bottom:25px;
+
+}
+
+.footer-social a{
+
+    width:45px;
+
+    height:45px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    border:2px solid var(--main);
+
+    color:var(--main);
+
+    transition:.4s;
+
+    text-decoration:none;
+
+}
+
+.footer-social a:hover{
+
+    background:var(--main);
+
+    color:#fff;
+
+    transform:translateY(-6px);
+
+}
+
+.copyright{
+
+    color:#999;
+
+    font-size:15px;
+
+}
+
+/* =====================================================
+   BACK TO TOP BUTTON
+===================================================== */
+
+#topBtn{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:50px;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--main);
+
+    color:#fff;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    display:none;
+
+    transition:.4s;
+
+    box-shadow:0 0 20px rgba(0,171,240,.4);
+
+}
+
+#topBtn:hover{
+
+    transform:translateY(-6px);
+
+    background:#0095d4;
+
+}
+/* =====================================================
+   RESPONSIVE DESIGN
+===================================================== */
+
+/* Laptop */
+
+@media (max-width:1200px){
+
+header{
+
+    padding:20px 6%;
+
+}
+
+.home,
+#about,
+#skills,
+#projects,
+#services,
+#education,
+#certificates,
+#contact{
+
+    padding:100px 6%;
+
+}
+
+.home-content h1{
+
+    font-size:55px;
+
+}
+
+.home-content h2{
+
+    font-size:30px;
+
+}
+
+}
+
+/* Tablet */
+
+@media (max-width:991px){
+
+header{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+nav{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:20px;
+
+}
+
+.home{
+
+    flex-direction:column-reverse;
+
+    text-align:center;
+
+}
+
+.home-content{
+
+    width:100%;
+
+}
+
+.home-image{
+
+    margin-bottom:30px;
+
+}
+
+.home-image img{
+
+    width:300px;
+
+    height:300px;
+
+}
+
+.buttons{
+
+    justify-content:center;
+
+}
+
+.social-icons{
+
+    justify-content:center;
+
+}
+
+.about-container{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.about-image{
+
+    margin-bottom:30px;
+
+}
+
+.project-content{
+
+    text-align:center;
+
+}
+
+}
+
+/* Mobile */
+
+@media (max-width:768px){
+
+.logo{
+
+    font-size:28px;
+
+}
+
+nav a{
+
+    font-size:16px;
+
+}
+
+.home{
+
+    padding-top:150px;
+
+}
+
+.home-content h1{
+
+    font-size:42px;
+
+}
+
+.home-content h2{
+
+    font-size:24px;
+
+}
+
+.home-content h3{
+
+    font-size:22px;
+
+}
+
+.home-content p{
+
+    font-size:16px;
+
+}
+
+.heading h2{
+
+    font-size:34px;
+
+}
+
+.home-image img{
+
+    width:240px;
+
+    height:240px;
+
+}
+
+.buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.btn,
+.btn2{
+
+    width:220px;
+
+    text-align:center;
+
+}
+
+.skill-card,
+.project-card,
+.service-card,
+.certificate-card{
+
+    padding:25px;
+
+}
+
+.project-card img{
+
+    height:180px;
+
+}
+
+.footer-social{
+
+    flex-wrap:wrap;
+
+}
+
+}
+
+/* Small Mobile */
+
+@media (max-width:480px){
+
+header{
+
+    padding:15px;
+
+}
+
+.logo{
+
+    font-size:24px;
+
+}
+
+.home-content h1{
+
+    font-size:34px;
+
+}
+
+.home-content h2{
+
+    font-size:20px;
+
+}
+
+.home-content p{
+
+    font-size:15px;
+
+}
+
+.heading h2{
+
+    font-size:28px;
+
+}
+
+.about-image img{
+
+    width:220px;
+
+    height:220px;
+
+}
+
+.home-image img{
+
+    width:200px;
+
+    height:200px;
+
+}
+
+.timeline-box{
+
+    padding:20px;
+
+}
+
+form input,
+form textarea{
+
+    padding:15px;
+
+}
+
+#topBtn{
+
+    width:45px;
+
+    height:45px;
+
+    right:15px;
+
+    bottom:15px;
+
+}
+
+}
+/* =====================================================
+   FINAL ANIMATIONS & EFFECTS
+===================================================== */
+
+/* Smooth fade animation */
+
+.fade-up{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all .8s ease;
+}
+
+.fade-up.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* Zoom animation */
+
+.zoom-in{
+    opacity:0;
+    transform:scale(.9);
+    transition:.8s ease;
+}
+
+.zoom-in.show{
+    opacity:1;
+    transform:scale(1);
+}
+
+/* Active navigation */
+
+nav a.active{
+    color:var(--main);
+}
+
+nav a.active::after{
+    content:"";
+    display:block;
+    width:100%;
+    height:2px;
+    background:var(--main);
+    margin-top:4px;
+}
+
+/* Selection Color */
+
+::selection{
+    background:var(--main);
+    color:#fff;
+}
+
+/* Smooth image hover */
+
+img{
+    transition:.4s ease;
+}
+
+/* Card hover */
+
+.skill-card,
+.project-card,
+.service-card,
+.certificate-card,
+.timeline-box{
+    will-change:transform;
+}
+
+/* =====================================================
+   DARK MODE SUPPORT
+===================================================== */
+
+body.light-mode{
+
+    --bg:#f5f7fa;
+    --second-bg:#ffffff;
+    --text:#222;
+    --white:#111;
+}
+
+body.light-mode{
+
+    background:var(--bg);
+    color:var(--text);
+
+}
+
+body.light-mode header{
+
+    background:rgba(255,255,255,.95);
+
+}
+
+body.light-mode .skill-card,
+body.light-mode .project-card,
+body.light-mode .service-card,
+body.light-mode .certificate-card,
+body.light-mode .timeline-box,
+body.light-mode .about-info div,
+body.light-mode form input,
+body.light-mode form textarea{
+
+    background:#ffffff;
+    color:#222;
+    border:1px solid #ddd;
+
+}
+
+body.light-mode footer{
+
+    background:#ececec;
+
+}
+
+body.light-mode .project-content p,
+body.light-mode .service-card p,
+body.light-mode .certificate-card p,
+body.light-mode .timeline-box p,
+body.light-mode .about-content p{
+
+    color:#555;
+
+}
+
+/* =====================================================
+   LOADER (Optional)
+===================================================== */
+
+.loader{
+
+    position:fixed;
+    inset:0;
+    background:#081b29;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+
+}
+
+.loader.hide{
+
+    display:none;
+
+}
+
+.loader::before{
+
+    content:"";
+    width:60px;
+    height:60px;
+    border:6px solid rgba(255,255,255,.2);
+    border-top:6px solid var(--main);
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+/* =====================================================
+   END OF CSS
+===================================================== */
